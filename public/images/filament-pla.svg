@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <radialGradient id="bgPla" cx="52%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#22261E"/>
+      <stop offset="60%" stop-color="#0D100D"/>
+      <stop offset="100%" stop-color="#080A09"/>
+    </radialGradient>
+    <radialGradient id="flange" cx="45%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#252A22"/>
+      <stop offset="70%" stop-color="#131712"/>
+      <stop offset="100%" stop-color="#0B0D0B"/>
+    </radialGradient>
+    <radialGradient id="strandIvory" cx="45%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#F7F5ED"/>
+      <stop offset="55%" stop-color="#DDD9CB"/>
+      <stop offset="100%" stop-color="#9A9689"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bgPla)"/>
+  <ellipse cx="600" cy="760" rx="310" ry="34" fill="#030403" opacity="0.85"/>
+  <!-- Outer spool flange -->
+  <circle cx="600" cy="445" r="295" fill="url(#flange)" stroke="#3D4437" stroke-width="3"/>
+  <!-- Wound ivory PLA coil rings -->
+  <circle cx="600" cy="445" r="252" fill="url(#strandIvory)"/>
+  <g stroke="#B8B3A4" stroke-width="2.2" opacity="0.55">
+    <circle cx="600" cy="445" r="244"/><circle cx="600" cy="445" r="236"/>
+    <circle cx="600" cy="445" r="228"/><circle cx="600" cy="445" r="220"/>
+    <circle cx="600" cy="445" r="212"/><circle cx="600" cy="445" r="204"/>
+    <circle cx="600" cy="445" r="196"/><circle cx="600" cy="445" r="188"/>
+    <circle cx="600" cy="445" r="180"/><circle cx="600" cy="445" r="172"/>
+    <circle cx="600" cy="445" r="164"/><circle cx="600" cy="445" r="156"/>
+    <circle cx="600" cy="445" r="148"/><circle cx="600" cy="445" r="140"/>
+  </g>
+  <!-- Directional sheen -->
+  <path d="M365 340C425 225 585 180 715 235" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" opacity="0.16"/>
+  <!-- Inner hub -->
+  <circle cx="600" cy="445" r="126" fill="#151913" stroke="#475040" stroke-width="3"/>
+  <circle cx="600" cy="445" r="76" fill="#080A09" stroke="#30372A" stroke-width="2"/>
+  <!-- Cutout spokes -->
+  <g stroke="#080A09" stroke-width="14" stroke-linecap="round">
+    <line x1="600" y1="338" x2="600" y2="352"/>
+    <line x1="600" y1="538" x2="600" y2="552"/>
+    <line x1="493" y1="445" x2="507" y2="445"/>
+    <line x1="693" y1="445" x2="707" y2="445"/>
+  </g>
+  <!-- Loose filament tail -->
+  <path d="M845 480C890 560 945 645 1040 675" stroke="#EDEADF" stroke-width="6" stroke-linecap="round"/>
+</svg>

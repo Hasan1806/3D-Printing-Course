@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#192117"/>
+      <stop offset="65%" stop-color="#0D100D"/>
+      <stop offset="100%" stop-color="#080A09"/>
+    </radialGradient>
+    <linearGradient id="partA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B3229"/>
+      <stop offset="50%" stop-color="#181D17"/>
+      <stop offset="100%" stop-color="#0E120E"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D7FF3F" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#D7FF3F" stop-opacity="0.08"/>
+    </linearGradient>
+    <pattern id="layers" width="8" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="2" x2="8" y2="2" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g opacity="0.22" stroke="#30372A" stroke-width="1">
+    <path d="M0 150H1200M0 300H1200M0 450H1200M0 600H1200M0 750H1200"/>
+    <path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900"/>
+  </g>
+  <!-- Workbench shadow -->
+  <ellipse cx="600" cy="705" rx="340" ry="38" fill="#030403" opacity="0.85"/>
+  <!-- Exploded functional mounting bracket assembly -->
+  <g transform="translate(260 220)">
+    <!-- Base flange -->
+    <path d="M120 380L340 270L580 390L360 500Z" fill="url(#partA)" stroke="#485341" stroke-width="2"/>
+    <path d="M120 380L340 270L580 390L360 500Z" fill="url(#layers)"/>
+    <path d="M120 380V418L360 538L580 428V390" fill="#10140F" stroke="#364030" stroke-width="2"/>
+    <!-- Bolt holes -->
+    <ellipse cx="230" cy="392" rx="18" ry="10" fill="#080A09" stroke="#D7FF3F" stroke-opacity="0.45" stroke-width="1.5"/>
+    <ellipse cx="470" cy="392" rx="18" ry="10" fill="#080A09" stroke="#D7FF3F" stroke-opacity="0.45" stroke-width="1.5"/>
+    <ellipse cx="355" cy="450" rx="22" ry="12" fill="#080A09" stroke="#626D5B" stroke-width="1.5"/>
+    <!-- Vertical gusset rib -->
+    <path d="M295 315L395 265V115L295 165Z" fill="#1C221A" stroke="#535F4B" stroke-width="2"/>
+    <path d="M395 265L455 295V145L395 115Z" fill="#121611" stroke="#3B4535" stroke-width="2"/>
+    <path d="M295 165L395 115L455 145L355 195Z" fill="#2A3227" stroke="url(#rim)" stroke-width="2"/>
+    <circle cx="375" cy="195" r="24" fill="#080A09" stroke="#D7FF3F" stroke-width="2" stroke-opacity="0.8"/>
+    <circle cx="375" cy="195" r="11" fill="#151B14" stroke="#64705B" stroke-width="1.5"/>
+    <!-- Exploded collar floating above -->
+    <g transform="translate(0 -75)">
+      <ellipse cx="375" cy="120" rx="54" ry="26" fill="#21281E" stroke="#D7FF3F" stroke-width="1.8" stroke-opacity="0.75"/>
+      <path d="M321 120V152C321 166 345 178 375 178C405 178 429 166 429 152V120" fill="#141913" stroke="#4D5946" stroke-width="1.8"/>
+      <ellipse cx="375" cy="120" rx="25" ry="12" fill="#080A09" stroke="#5D6955" stroke-width="1.5"/>
+    </g>
+    <!-- CAD projection axis lines -->
+    <line x1="375" y1="45" x2="375" y2="335" stroke="#D7FF3F" stroke-width="1.2" stroke-dasharray="5 6" stroke-opacity="0.65"/>
+    <line x1="230" y1="310" x2="230" y2="392" stroke="#A6AAA1" stroke-width="1" stroke-dasharray="4 5" stroke-opacity="0.45"/>
+    <line x1="470" y1="310" x2="470" y2="392" stroke="#A6AAA1" stroke-width="1" stroke-dasharray="4 5" stroke-opacity="0.45"/>
+  </g>
+  <!-- Technical callout frame -->
+  <g stroke="#D7FF3F" stroke-opacity="0.4" stroke-width="1.2">
+    <path d="M72 72H112M72 72V112"/>
+    <path d="M1128 72H1088M1128 72V112"/>
+    <path d="M72 828H112M72 828V788"/>
+    <path d="M1128 828H1088M1128 828V788"/>
+  </g>
+</svg>

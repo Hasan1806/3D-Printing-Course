@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+:root {
+  --background: #080a09;
+  --surface: #141914;
+  --surface-secondary: #0d100d;
+  --primary: #d7ff3f;
+  --primary-hover: #c7ff28;
+  --foreground: #f7f7f2;
+  --muted: #a6aaa1;
+  --paper: #f3f1e9;
+  --border: #30372a;
+  --dark-text: #10130b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-paper: var(--paper);
+  --color-border: var(--border);
+  --color-dark-text: var(--dark-text);
+
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+}
+
+html {
+  background-color: var(--background);
+  color: var(--foreground);
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--primary);
+  color: var(--dark-text);
+}
+
+/* Global 12-column editorial container */
+.site-container {
+  width: 100%;
+  max-width: 1360px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+@media (min-width: 640px) {
+  .site-container {
+    padding-inline: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-container {
+    padding-inline: 64px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .site-container {
+    padding-inline: 80px;
+  }
+}
+
+/* Subtle industrial grid backdrop for machine showcase */
+.tech-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(48, 55, 42, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(48, 55, 42, 0.28) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.tech-grid-bg-ivory {
+  background-image:
+    linear-gradient(to right, rgba(16, 19, 11, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 19, 11, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+/* Marquee seamless track */
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee,
+.marquee-wrapper:focus-within .animate-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
